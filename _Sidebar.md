@@ -1,1 +1,1 @@
-- Spis tresci
+- [Spis Treści](https://github.com/Materdelo/Test---School-exercise/wiki/Spis-tre%C5%9Bci)
