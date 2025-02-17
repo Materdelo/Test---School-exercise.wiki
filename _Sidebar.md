@@ -3,3 +3,4 @@
   - [PyDoc](https://github.com/Materdelo/Test---School-exercise/wiki/PyDoc)
   - [Sphinx](https://github.com/Materdelo/Test---School-exercise/wiki/Sphinx)
   - [PHPDocumentator](https://github.com/Materdelo/Test---School-exercise/wiki/phpDocumentator)
+  - [Autor](https://github.com/Materdelo/Test---School-exercise/wiki/Autor)
